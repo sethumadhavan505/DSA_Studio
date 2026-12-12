@@ -262,6 +262,7 @@ test("Revision resolves registered problem IDs and leaves other problems unsuppo
     getVisualizationForProblem("gfg-insertion-sort"),
     getVisualization("insertion-sort"),
   );
+  assert.equal(getVisualizationForProblem("gfg-merge-sort"), getVisualization("merge-sort"));
   assert.equal(getVisualizationForProblem("sort-an-array"), undefined);
 });
 
