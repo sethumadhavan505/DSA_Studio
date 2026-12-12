@@ -466,6 +466,7 @@ const VISUALIZATION_BY_PROBLEM = new Map([
   ["gfg-bubble-sort", "bubble-sort"],
   ["gfg-selection-sort", "selection-sort"],
   ["gfg-insertion-sort", "insertion-sort"],
+  ["gfg-merge-sort", "merge-sort"],
   ["binary-search", "binary-search"],
   ["two-sum-ii-input-array-is-sorted", "two-pointer-sum"],
   ["roadmap-lc-two-sum-ii", "two-pointer-sum"],
